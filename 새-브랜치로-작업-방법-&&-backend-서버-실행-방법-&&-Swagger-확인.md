@@ -35,7 +35,9 @@
 # 3. Swagger 확인
 ---
 
-config 디렉토리에 default.yml 파일 저장 후 서버 실행
+### config 디렉토리에 default.yml 파일 저장 후 서버 실행
 
 `http://localhost:3000/docs` 로 접속
+
+### try it을 누르고 테스트 가능
 
